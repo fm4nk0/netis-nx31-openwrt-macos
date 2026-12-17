@@ -76,7 +76,7 @@
 ### 1. Скачайте скрипт и выдайте права на выполнение
 
 ```bash
-git clone https://github.com/ВАШ_НИК/netis-nx31-openwrt-macos.git
+git clone https://github.com/fm4nk0/netis-nx31-openwrt-macos.git
 cd netis-nx31-openwrt-macos
 chmod +x flash_nx31.sh
 ```
